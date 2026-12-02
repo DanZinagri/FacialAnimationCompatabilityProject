@@ -484,6 +484,8 @@ namespace FACP
                 case "Korg.Tusks":
                 case "Korg.Mouth":
                 case "Elves.EarlessHead":
+                case "ElvesContinued.EarlessHead":
+                case "ShadowOfTheEast.EarlessHead":
                 case "RimElves.EarlessHead":
                 case "Gnoblin.EarlessHead":
                 case "Gnoblin.OutwardEars":

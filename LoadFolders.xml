@@ -23,6 +23,7 @@
 		<li IfModActive="Rimsenal.Dioktri" IfModNotActive="Nals.FacialAnimationExperimentals">1.6/Mods/Dioktri</li>
 		<li IfModActiveAll="Rimsenal.Dioktri, Nals.FacialAnimationExperimentals">1.6/Mods/Dioktri_Experimentals</li>
 		<li IfModActive="ICC.FOV.ELVES">1.6/Mods/Elves</li>
+		<li IfModActive="DevDesigner.Elves.Continued">1.6/Mods/ElvesContinued</li>
 		<li IfModActive="erin.expie">Common/Mods/Expie</li>
 		<li IfModActive="erin.expie">1.6/Mods/Expie</li>
 		<li IfModActive="Erin.Fenrisulfr">Common/Mods/Fenrisulfr</li>
@@ -50,6 +51,7 @@
 		<li IfModActive="VexedTrees980.RimElvesBiotech">1.6/Mods/RimElves</li>
 		<li IfModActive="VexedTrees980.RimGnoblinsBiotech">Common/Mods/RimGnoblins</li>
 		<li IfModActive="VexedTrees980.RimGnoblinsBiotech">1.6/Mods/RimGnoblins</li>
+		<li IfModActive="LOTR.ShadowOfTheEast">1.6/Mods/ShadowOfTheEast</li>
 		<li IfModActive="Erin.Shisune">Common/Mods/Shisune</li>
 		<li IfModActive="Erin.Shisune">1.6/Mods/Shisune</li>
 		<li IfModActive="Sovereign.bnuy">Common/Mods/Starlet</li>
@@ -89,6 +91,7 @@
 		<li IfModActive="Rimsenal.Dioktri" IfModNotActive="Nals.FacialAnimationExperimentals">1.7/Mods/Dioktri</li>
 		<li IfModActiveAll="Rimsenal.Dioktri, Nals.FacialAnimationExperimentals">1.7/Mods/Dioktri_Experimentals</li>
 		<li IfModActive="ICC.FOV.ELVES">1.7/Mods/Elves</li>
+		<li IfModActive="DevDesigner.Elves.Continued">1.7/Mods/ElvesContinued</li>
 		<li IfModActive="erin.expie">Common/Mods/Expie</li>
 		<li IfModActive="erin.expie">1.7/Mods/Expie</li>
 		<li IfModActive="Erin.Fenrisulfr">Common/Mods/Fenrisulfr</li>
@@ -116,6 +119,7 @@
 		<li IfModActive="VexedTrees980.RimElvesBiotech">1.7/Mods/RimElves</li>
 		<li IfModActive="VexedTrees980.RimGnoblinsBiotech">Common/Mods/RimGnoblins</li>
 		<li IfModActive="VexedTrees980.RimGnoblinsBiotech">1.7/Mods/RimGnoblins</li>
+		<li IfModActive="LOTR.ShadowOfTheEast">1.7/Mods/ShadowOfTheEast</li>
 		<li IfModActive="Erin.Shisune">Common/Mods/Shisune</li>
 		<li IfModActive="Erin.Shisune">1.7/Mods/Shisune</li>
 		<li IfModActive="Sovereign.bnuy">Common/Mods/Starlet</li>

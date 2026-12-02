@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Gated by LoadFolders: IfModActive="DevDesigner.Elves.Continued" -->
+<Patch>
+
+    <!-- ElvesContinued.EarlessHead : the elf xenotypes' ears come from DevDesigner_DryadEars, a
+         render node drawn on top of the head, so the head underneath has to come without ears of its
+         own or the pawn ends up with two pairs.
+
+         The art is this mod's shared Earless head (root Textures/Earless), not a copy.
+
+         A def of our own, so it is added unconditionally. Switched off, the startup pass
+         parks it on a gene that cannot exist rather than deleting it. -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs</xpath>
+        <value>
+            <FacialAnimation.HeadTypeDef>
+                <defName>FACP_ElvesContinuedEarless</defName>
+                <texPath>Earless</texPath>
+                <probability>1</probability>
+                <shader>Map/CutoutSkin</shader>
+                <shaderColorOverride>Map/CutoutSkinOverride</shaderColorOverride>
+                <targetGeneDefs>
+                    <li>DevDesigner_DryadEars</li>
+                </targetGeneDefs>
+            </FacialAnimation.HeadTypeDef>
+        </value>
+    </Operation>
+
+</Patch>

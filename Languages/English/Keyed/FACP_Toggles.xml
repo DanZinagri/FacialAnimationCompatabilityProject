@@ -195,6 +195,11 @@
 	<FACP.Toggle.Elves.EarlessHead.Label>Earless head for sharp ears</FACP.Toggle.Elves.EarlessHead.Label>
 	<FACP.Toggle.Elves.EarlessHead.Desc>Gives pawns with Ears_HighSharp, Ears_MidSharp or Ears_LowSharp an earless Facial Animation head, so the head's own ears do not show underneath the gene's.</FACP.Toggle.Elves.EarlessHead.Desc>
 
+	<!-- Elves (Continued) -->
+	<FACP.Category.ElvesContinued>Elves (Continued)</FACP.Category.ElvesContinued>
+	<FACP.Toggle.ElvesContinued.EarlessHead.Label>Earless head for elven ears</FACP.Toggle.ElvesContinued.EarlessHead.Label>
+	<FACP.Toggle.ElvesContinued.EarlessHead.Desc>Gives pawns with DevDesigner_DryadEars an earless Facial Animation head, so the head's own ears do not show underneath the gene's.</FACP.Toggle.ElvesContinued.EarlessHead.Desc>
+
 	<!-- Rim-Elves -->
 	<FACP.Category.RimElves>Rim-Elves</FACP.Category.RimElves>
 	<FACP.Toggle.RimElves.EarlessHead.Label>Earless head for pointed ears</FACP.Toggle.RimElves.EarlessHead.Label>
@@ -212,6 +217,11 @@
 	<FACP.Toggle.Gnoblin.Nose.Desc>Points RG_GoblinNose at this mod's goblin and gnome nose textures. Switched off, Rim-Gnoblins draws its own.</FACP.Toggle.Gnoblin.Nose.Desc>
 	<FACP.Toggle.Gnoblin.MaleOnlyNose.Label>Male-only nose</FACP.Toggle.Gnoblin.MaleOnlyNose.Label>
 	<FACP.Toggle.Gnoblin.MaleOnlyNose.Desc>Female pawns with RG_GoblinNose draw no nose; males keep it. Off by default.</FACP.Toggle.Gnoblin.MaleOnlyNose.Desc>
+
+	<!-- Legacy of The Rim - Shadow of the East -->
+	<FACP.Category.ShadowOfTheEast>Legacy of The Rim - Shadow of the East</FACP.Category.ShadowOfTheEast>
+	<FACP.Toggle.ShadowOfTheEast.EarlessHead.Label>Earless head for mordor ears</FACP.Toggle.ShadowOfTheEast.EarlessHead.Label>
+	<FACP.Toggle.ShadowOfTheEast.EarlessHead.Desc>Gives pawns with LOTR_EarsMordor an earless Facial Animation head, so the head's own ears do not show underneath the gene's.</FACP.Toggle.ShadowOfTheEast.EarlessHead.Desc>
 
 	<!-- Faun -->
 	<FACP.Category.Faun>Faun</FACP.Category.Faun>

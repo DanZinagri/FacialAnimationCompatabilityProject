@@ -74,6 +74,8 @@
 		<li>icc.fov.elves</li>
 		<li>vexedtrees980.rimelvesbiotech</li>
 		<li>vexedtrees980.rimgnoblinsbiotech</li>
+		<li>devdesigner.elves.continued</li>
+		<li>lotr.shadowoftheeast</li>
 	</loadAfter>
 	<loadBefore>
 		<li>barb.facetexture</li>

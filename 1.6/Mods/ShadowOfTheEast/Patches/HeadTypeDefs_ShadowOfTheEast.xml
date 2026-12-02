@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Gated by LoadFolders: IfModActive="LOTR.ShadowOfTheEast" -->
+<Patch>
+
+    <!-- ShadowOfTheEast.EarlessHead : the snaga xenotype's ears come from LOTR_EarsMordor, a render
+         node drawn on top of the head, so the head underneath has to come without ears of its own
+         or the pawn ends up with two pairs. Its head gene (LOTR_HeadMordor) only forces a vanilla
+         head type, which Facial Animation replaces anyway, so nothing competes with this.
+
+         The art is this mod's shared Earless head (root Textures/Earless), not a copy.
+
+         A def of our own, so it is added unconditionally. Switched off, the startup pass
+         parks it on a gene that cannot exist rather than deleting it. -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs</xpath>
+        <value>
+            <FacialAnimation.HeadTypeDef>
+                <defName>FACP_MordorEarless</defName>
+                <texPath>Earless</texPath>
+                <probability>1</probability>
+                <shader>Map/CutoutSkin</shader>
+                <shaderColorOverride>Map/CutoutSkinOverride</shaderColorOverride>
+                <targetGeneDefs>
+                    <li>LOTR_EarsMordor</li>
+                </targetGeneDefs>
+            </FacialAnimation.HeadTypeDef>
+        </value>
+    </Operation>
+
+</Patch>

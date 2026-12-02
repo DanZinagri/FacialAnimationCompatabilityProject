@@ -70,6 +70,8 @@ namespace FACP
             { "Korg.Head", new[] { "FACP_KorgHead" } },
             { "Korg.Mouth", new[] { "FACP_KorgMouthNormal" } },
             { "Elves.EarlessHead", new[] { "FACP_ElvesEarless" } },
+            { "ElvesContinued.EarlessHead", new[] { "FACP_ElvesContinuedEarless" } },
+            { "ShadowOfTheEast.EarlessHead", new[] { "FACP_MordorEarless" } },
             { "RimElves.EarlessHead", new[] { "FACP_RimElvesEarless" } },
             { "Gnoblin.EarlessHead", new[] { "FACP_GnoblinEarless" } },
             { "Dioktri.SnakeTongue", new[] { "FACP_SnakeMouthNormal", "FACP_SnakeMouthFang", "FACP_SnakeMouthShark" } },
@@ -220,6 +222,9 @@ namespace FACP
             // ---- Faction - Elves ----
             Add(list, "Elves.EarlessHead", "ICC.FOV.ELVES");
 
+            // ---- Elves (Continued) ----
+            Add(list, "ElvesContinued.EarlessHead", "DevDesigner.Elves.Continued");
+
             // ---- Rim-Elves ----
             Add(list, "RimElves.EarlessHead", "VexedTrees980.RimElvesBiotech");
 
@@ -229,6 +234,9 @@ namespace FACP
             Add(list, "Gnoblin.OutwardEars", "VexedTrees980.RimGnoblinsBiotech");
             Add(list, "Gnoblin.Nose", "VexedTrees980.RimGnoblinsBiotech");
             Add(list, "Gnoblin.MaleOnlyNose", "VexedTrees980.RimGnoblinsBiotech", defaultOff: true);
+
+            // ---- Legacy of The Rim - Shadow of the East ----
+            Add(list, "ShadowOfTheEast.EarlessHead", "LOTR.ShadowOfTheEast");
 
             // ---- Faun ----
             Add(list, "Faun.DeerHead", "V.Rooboid.Faun");
